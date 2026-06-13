@@ -1,0 +1,2 @@
+# Meta-Ensemble-Learning-For-Heart-Disease-Prediction-A-Stacking-Based-Approach-With-Explainable-AI
+This project proposes a Meta-Ensemble Learning framework using a Stacking-Based Approach combined with Explainable Artificial Intelligence (XAI) techniques to improve prediction accuracy and transparency in heart disease diagnosis.In this approach, multiple base machine learning models are trained on heart disease datasets.
